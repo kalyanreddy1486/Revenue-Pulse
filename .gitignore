@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Generated output (recreate by running the pipeline)
+output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend (Next.js uses its own .gitignore inside frontend/)
+# Listed here so root-level tools respect them:
+frontend/node_modules/
+frontend/.next/
+frontend/out/

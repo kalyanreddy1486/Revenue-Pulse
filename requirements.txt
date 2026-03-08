@@ -1,0 +1,6 @@
+# DVST Project - FreshBite Sales Analysis & Prediction
+pandas>=1.3.0
+openpyxl>=3.0.0
+scikit-learn>=1.5.0
+lightgbm>=4.6.0
+matplotlib>=3.4.0
